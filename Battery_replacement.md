@@ -119,7 +119,7 @@ And this is what we get:<br>
 ## LM2576S
 Instead of the lab power supply unit I will use the 19V notebook charger and a laying-around LM2596S board with a not-so-proper current limit option.
 My LM2596S circuit reaches 60°C when delivering 1A current, so I do not want to go higher.
-The CV/CC curve seems to be not steep enough resulting in long charge time with lower than set current. This is caused by a combination of the not proper working current-limit option and the resistance of the wires, DC barrel connector an dideal-diode-FET Rds_on. Here is definitely a better charger needed, ideally built-in into the scope housing.
+The CV/CC curve seems to be not steep enough resulting in long charge time with lower than set current. This is caused by a combination of the not proper working current-limit option and the resistance of the wires, DC barrel connector an ideal-diode-FET Rds_on. Here is definitely a better charger needed, ideally built-in into the scope housing.
 But for the moment it will be OK.
 
 
