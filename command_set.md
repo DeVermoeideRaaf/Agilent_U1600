@@ -59,10 +59,10 @@ Button names are taken from software PC Link V2.51. This software does not seem 
 |rotary button ccw    |                     |06 31 3e 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
 |rotary button cw     |                     |06 31 3f 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
 |rotary button press  |                     |06 37 30 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
-|F1                   |funtion key 1        |06 33 30 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
-|F2                   |funtion key 2        |06 33 31 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
-|F3                   |funtion key 3        |06 33 32 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
-|F4                   |funtion key 4        |06 33 33 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
+|F1                   |function key 1       |06 33 30 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
+|F2                   |function key 2       |06 33 31 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
+|F3                   |function key 3       |06 33 32 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
+|F4                   |function key 4       |06 33 33 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
 |TRIGGER              |                     |06 32 30 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
 |MEASURE              |                     |06 32 31 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
 |CURSOR               |                     |06 32 34 00 00 3b|                     00 &lt;data&gt; 00 4F 4B 00|
@@ -78,7 +78,7 @@ Button names are taken from software PC Link V2.51. This software does not seem 
 
 Note 1: The data bytes depend on the actual running function/mode (scope, meter,...).<br>
 Note 2: The menu options controlled by the function keys are not transmitted via the response. So the remote control software must know the menu structure.<br>
-Note 3: There seems to be a buffer for the response. For example: If scope is running and METER is send, the response contains scope data. The next response contains meter data.<br>
+Note 3: There seems to be a buffer for the response. For example: If SCOPE is running and METER is send, the response contains scope data. The next response contains meter data.<br>
 
 ### Examples
 ![The screenshot shows PulseView record from sending the START-command and part of the response](https://github.com/DeVermoeideRaaf/Agilent_U1600/blob/main/resources/U1604A_cmd_PowerOn.png "PulseView decoding the PowerOn command and the response")
