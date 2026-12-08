@@ -40,7 +40,7 @@ Note: The serialNumber is X-ed by the author ;-)
 ## Commands
 Most commands consist of six bytes.
 Usually command starts with hex 06 and ends with hex 3b.
-Button names are taken from software PC Link V2.51. This software does not seem to run under Windows 11 and WINE (no connection to scope possible).
+Button names are taken from software PC Link V2.51. This software does not seem to run under WINE (no connection to scope possible).
 
 ![The screenshot shows the scope surface as its rendered in PC Link 2.51](https://github.com/DeVermoeideRaaf/Agilent_U1600/blob/main/resources/PCLink251-ScopeSurface.png "Scope surfave shown in PC Link 2.51")
 
